@@ -1,0 +1,18 @@
+.main {
+  background-image: url(../public/4021575.png);
+  background-size: cover;
+  width: 525px;
+  height: 540px;
+  margin: auto;
+  
+}
+textarea {
+  width: 66%;
+  height: 150px;
+  margin: 10px 50px;
+  border: 2px double red;
+}
+h1 {
+  padding: 35px 50px;
+  color: red;
+}
